@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>مستندات</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: "B Titr", sans-serif;
+      background-color: #f4f6f9;
+      color: #333;
+      padding: 40px;
+      text-align: center;
+      direction: rtl;
+    }
+    h1 {
+      color: #1a73e8;
+      margin-bottom: 30px;
+    }
+    a {
+      display: inline-block;
+      margin: 20px;
+      padding: 15px 30px;
+      background-color: #1a73e8;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 16px;
+    }
+    a:hover {
+      background-color: #155ab6;
+    }
+    iframe {
+      margin-top: 30px;
+      width: 100%;
+      max-width: 720px;
+      height: 405px;
+      border: none;
+      border-radius: 12px;
+      box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+    }
+  </style>
+<script defer data-domain="black-meggi-61.tiiny.site" src="https://analytics.tiiny.site/js/plausible.js"></script><script type="text/javascript" src="https://tiiny.host/ad-script.js"></script><script defer data-domain="black-meggi-61.tiiny.site" src="https://analytics.tiiny.site/js/plausible.js"></script><script type="text/javascript" src="https://tiiny.host/ad-script.js"></script></head>
+<body>
+
+  <h1>مستندات</h1>
+
+  <!-- لینک نمایش فایل جداول و نمودارهای برنامه هفتم 6-10-404 Google Slides -->
+  <a href="https://drive.google.com/file/d/1ZkVbHq6U5qLBlM6LlHKzNz9mOBg8KL0c/view?usp=drive_link" target="_blank">
+    📥 مشاهده جداول و نمودارهای برنامه هفتم 6-10-404
+  </a>
+
+  <!-- لینک گزارش جامع برنامه هفتم 7 دی 404 (Google Drive) -->
+  <a href="https://docs.google.com/document/d/1CKMk5RSxvf7oiA7b6N42XFHxhKJl9HL-/edit?usp=drive_link&ouid=109285264814171573531&rtpof=true&sd=true" target="_blank">
+    🎥 مشاهده گزارش جامع برنامه هفتم 7 دی 404
+  </a>
+
+</body>
+</html>
